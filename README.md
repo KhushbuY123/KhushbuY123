@@ -1,70 +1,133 @@
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Hii,+There!+👋;This+is+Khushbu+Yadav....&center=true&size=30">
-  </a>
-</h1>
-<br>
+ <div align="center">
 
+# 👋 Hi, I'm Khushbu Yadav
 
-- I’m currently working as a MERN Stack Developer, building full-stack web applications.
+### MERN Stack Developer | Full Stack Developer
 
-- Reach me at **khushbuyad123@gmail.com**
+*Building scalable, responsive and user-friendly web applications.*
 
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=MERN+Stack+Developer;React+%7C+Node.js+%7C+TypeScript;Turning+Ideas+Into+Reality;Always+Learning+New+Things)](https://git.io/typing-svg)
 
----
-### 📈 GitHub Activity Graph:
-
-[![Khushbu's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=KhushbuY123&bg_color=0f2d3d&color=1cadfb&line=1cadfb&point=1cadfb&area=true&hide_border=true)](https://github.com/KhushbuY123/github-readme-activity-graph)
-  
- ---
-## 📈 Status
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=KhushbuY123&show_icons=true&theme=tokyonight" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=KhushbuY123&theme=tokyonight" />
-</p>
-
-
----
-### 📈 Coding Profile:
-<p align="center">
-  <a target="_blank" href="https://leetcode.com/u/KhushbuY123/" rel="noopener noreferrer">
-    <img src="https://leetcard.jacoblin.cool/KhushbuY123?theme=nord&font=Poppins%20Infant&ext=heatmap">
-  </a>
-</p>
-
----
-
-### 👨‍💻 Top Languages Used:
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KhushbuY123&layout=compact&bg_color=0f2d3d&title_color=ffffff&text_color=ffffff" />
-</p>
-
-
----
-
-
-### Technologies ( I have worked with)
 <p>
-💻 <strong>Languages:</strong> Python, JavaScript, TypeScript, HTML, CSS <br/>
+  <a href="https://github.com/KhushbuY123">
+    <img src="https://komarev.com/ghpvc/?username=KhushbuY123&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+  </a>
+  <a href="https://github.com/KhushbuY123?tab=followers">
+    <img src="https://img.shields.io/github/followers/KhushbuY123?label=Followers&style=flat&color=blue" alt="Followers"/>
+  </a>
+</p>
 
-🎨 <strong>Frontend:</strong> React.js, Next.js, Tailwind CSS, Bootstrap, ShadCN <br/>
+<p>
+  <a href="mailto:khushbuyad123@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://linkedin.com/in/khushbu10yadav">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/KhushbuY123">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
-⚙️ <strong>Backend:</strong> Node.js, Express.js <br/>
+</div>
 
-🗄️ <strong>Databases:</strong> MongoDB, PostgreSQL
+---
+
+## 💫 About Me
+
+- 💻 Currently working as a **MERN Stack Developer**.
+- 🚀 Building full-stack web applications and exploring new technologies.
+- 🌱 Learning and improving my skills in React, TypeScript, Node.js and system design.
+- 🧩 Interested in building practical solutions to real-world problems.
+- 🎯 Always excited to learn, build and grow as a developer.
+- 📫 Reach me at **[khushbuyad123@gmail.com](mailto:khushbuyad123@gmail.com)**.
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### 💻 Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=javascript,typescript,python,html,css" />
+</p>
+
+### 🎨 Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap" />
+</p>
+
+### ⚙️ Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+### 🗄️ Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgresql" />
+</p>
+
+### 🔧 Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
 </p>
 
 ---
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/khushbu10yadav" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="khushbu10yadav" height="30" width="40" /></a>
 
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=KhushbuY123&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img width="49%" src="https://github-readme-streak-stats.demolab.com?user=KhushbuY123&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KhushbuY123&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+</div>
 
 ---
 
-### 🏆 Holopin Rewards
+## 📈 GitHub Contribution Activity
 
-[![Khushbu's Holopin Badges](https://holopin.me/@khushbu1023)](https://holopin.io/@khushbu1023)
+<div align="center">
 
+[![Khushbu's Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=KhushbuY123&bg_color=1a1b27&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true&custom_title=Khushbu's%20GitHub%20Contribution%20Graph)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
+</div>
+
+---
+
+## 🧠 LeetCode Profile
+
+<div align="center">
+
+[![Khushbu's LeetCode Stats](https://leetcard.jacoblin.cool/KhushbuY123?theme=nord&font=Poppins&ext=heatmap)](https://leetcode.com/u/KhushbuY123/)
+
+</div>
+
+---
+
+## 🏆 Holopin Badges
+
+<div align="center">
+
+[![Holopin Badges](https://holopin.me/@khushbu1023)](https://holopin.io/@khushbu1023)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💬 Let's Connect and Build Something Amazing!
+
+*Thanks for visiting my profile! Have a great day!* 💙
+
+</div>
