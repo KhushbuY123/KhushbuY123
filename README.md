@@ -58,30 +58,6 @@ I'm a MERN Stack Developer passionate about building full-stack applications and
 
 ---
 
-## 🚀 Featured Projects
-
-### 🤖 AI Interview Platform
-An AI-powered technical interview platform featuring conversational AI, voice interaction and a virtual interviewer.
-
-**Tech:** React, TypeScript, Node.js, AI APIs, TTS.
-
-### 💰 Smart Expense Tracker
-A full-stack expense management PWA for tracking transactions and managing personal finances.
-
-**Tech:** React, Node.js, PostgreSQL, PWA.
-
-### ⏰ Developer Rest Reminder
-A browser extension designed to remind developers to take breaks and maintain a healthy work routine.
-
-**Tech:** React, TypeScript, Vite.
-
-### 🛍️ E-commerce Development
-Developing modern e-commerce experiences with responsive interfaces and shopping functionality.
-
-**Tech:** React, JavaScript, Node.js.
-
----
-
 ## 💼 Professional Experience
 
 **MERN Stack Developer**
@@ -110,7 +86,7 @@ Developing modern e-commerce experiences with responsive interfaces and shopping
 
 <div align="center">
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=KhushbuY123&theme=tokyo-night&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Khushbu's GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=KhushbuY123&theme=tokyo-night&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </div>
 
