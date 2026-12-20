@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Khushbu Yadav
 
-### MERN Stack Developer | Full Stack Developer
+### MERN Stack Developer | Software Engineer
 
 Building modern, responsive and scalable web applications.
 
