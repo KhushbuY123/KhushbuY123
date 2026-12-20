@@ -70,7 +70,6 @@ I'm a MERN Stack Developer passionate about building full-stack applications and
 
 <h3>DevOps & Tools</h3>
 <p>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/AWS-Learning-FF9900?style=flat&logo=amazonaws&logoColor=white"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/>
