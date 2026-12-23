@@ -108,7 +108,7 @@ I'm a MERN Stack Developer passionate about building full-stack applications and
 
 <div align="center">
 
-[![Khushbu's GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=KhushbuY123&theme=tokyo-night&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Khushbu's GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=<KhushbuY123>&theme=dracula)
 
 </div>
 
